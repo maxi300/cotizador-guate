@@ -1,5 +1,5 @@
 /* Cotizador LG: permite abrir la app sin internet. No toca datos ni cálculos. */
-const CACHE = 'cotizador-lg-v1';
+const CACHE = 'cotizador-lg-v5';
 const SHELL = ['./', './index.html', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png'];
 self.addEventListener('install', e => {
